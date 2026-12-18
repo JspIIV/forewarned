@@ -1,0 +1,408 @@
+{
+  "txs": [
+    {
+      "label": "rule JUMPER_AFTER",
+      "hash": "0xda4d003d62d62a5985e5a73b69434d0a5237845d3451bef1ce2500c519e51464"
+    },
+    {
+      "label": "rule JUMPER_BEFORE",
+      "hash": "0x86dc0e1d1e25566e819478285164f9f8a837f10134e3047c1054f571dec18993"
+    },
+    {
+      "label": "rule CAREERS_BASE",
+      "hash": "0xa3ef94edd63f6a85dff3e9344858a1a636e206046c6c3eaad1d840e89e346423"
+    },
+    {
+      "label": "rule KRAKEN_PAGE",
+      "hash": "0xc7ab8918b43dc7b6c4ea24a4d966ea3756f8a21abdf9c1fdd42c88523a6da287"
+    },
+    {
+      "label": "rule UNISWAP",
+      "hash": "0xc8810e13c6a3fa2e65e3df217befa00913778c8a06e460b467a5475115367a28"
+    },
+    {
+      "label": "rule UNKNOWN_TX",
+      "hash": "0x4b1b82991c0f69d8ff01fecd39a9def86a2336969f613237161e240b99731c7d"
+    },
+    {
+      "label": "rule OTHER_CHAIN",
+      "hash": "0x8ccf9c3b2d7c9fee094fd1e8b7b98523e079ee80d0feec27c699a4d455c0e32b"
+    },
+    {
+      "label": "rule NOT_A_LINK",
+      "hash": "0xcaf47db9c1a5f22ebe5a26a961fd7f0dcbe0236668a4af61dda6ad8b8bfffc89"
+    },
+    {
+      "label": "rule JUMPER_AFTER again",
+      "hash": "0xc88971ec7dbff602a705a264fe6dac7bea922e6240fc02f8888a58f89d344f4f"
+    },
+    {
+      "label": "rule JUMPER_AFTER",
+      "hash": "0x03338949acc07e1922f26ca8308b8719674b65a3e16601c5e6eaf546dd63ea63"
+    },
+    {
+      "label": "rule KRAKEN_PAGE",
+      "hash": "0xa431a76e1acea4b52f39eee39ed168ee8500e2b00fd331327018c455de442fd2"
+    },
+    {
+      "label": "rule KRAKEN_PAGE",
+      "hash": "0x5f0079bd0c85b167a045b418b8a5e6d285c0607d46b6c17eee0f1ec0183aead6"
+    },
+    {
+      "label": "rule JUMPER_AFTER again",
+      "hash": "0xd21e91486ba22d00c10c077bf172ac6cee41ec5918ab67bdb84e40907e00afd2"
+    }
+  ],
+  "picked": {
+    "eth_after": "0xa57cfabbf57ce208f52a084494827d635c56fbcbd2c11d54f8ee147817ce5293",
+    "base_after": "0x13398b98706feb816feffee20ca1b8abfdec212cc2cacd58754efdfc3db2359a",
+    "eth_before": "0xd88ad530bd47d331edf4637720944b2375aca6f6cc6959ad886934d66fa0708b",
+    "eth_edge": "0xee190aeb2debcf6e04f5feb003d0fb02a8ce61524ca8ca635f16abcb8f48b819"
+  },
+  "JUMPER_BEFORE": {
+    "hash": "0x86dc0e1d1e25566e819478285164f9f8a837f10134e3047c1054f571dec18993",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657890,
+      "chain": 1,
+      "classified_at": "2026-12-18T14:47:03.951Z",
+      "evidence": "f2595ebdfbde282aba8e1565d560985937da605c71c7658dab61348d2971729a",
+      "from": "0x5875db54cd9ae2b2a875e09bb731772297ae9d92",
+      "gap_s": 400,
+      "link": "jumper.markets",
+      "status": "BLOCKED",
+      "time": 1797604823,
+      "verdict": "UNWARNED",
+      "why": "ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 400 s after block 26657890.",
+      "tx": "0xd88ad530bd47d331edf4637720944b2375aca6f6cc6959ad886934d66fa0708b",
+      "chain_name": "ethereum",
+      "ruled_at": 1797606396,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "CAREERS_BASE": {
+    "hash": "0xa3ef94edd63f6a85dff3e9344858a1a636e206046c6c3eaad1d840e89e346423",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 72073930,
+      "chain": 8453,
+      "classified_at": "2026-12-18T14:16:57.836Z",
+      "evidence": "0a0a399002120aaeb60514ea787129d7110e2a514a30ed1bd31e45e83651a79b",
+      "from": "0xdeaddeaddeaddeaddeaddeaddeaddeaddead0001",
+      "gap_s": 1743,
+      "link": "base-careers.online",
+      "status": "BLOCKED",
+      "time": 1797605161,
+      "verdict": "FOREWARNED",
+      "why": "ChainPatrol blocked base-careers.online at 2026-12-18T14:16:57.836Z, 1743 s before block 72073930.",
+      "tx": "0x13398b98706feb816feffee20ca1b8abfdec212cc2cacd58754efdfc3db2359a",
+      "chain_name": "base",
+      "ruled_at": 1797606436,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://base.drpc.org",
+          "https://gateway.tenderly.co/public/base"
+        ]
+      }
+    },
+    "final": true
+  },
+  "UNISWAP": {
+    "hash": "0xc8810e13c6a3fa2e65e3df217befa00913778c8a06e460b467a5475115367a28",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657922,
+      "chain": 1,
+      "classified_at": "",
+      "evidence": "c7c6376ea9c1a73952909d19b1c5c01b67da96649090e59f8aa851fed0ca9ee3",
+      "from": "0x05cd9660d3ff4d4de8ddfb139819595795a5e01f",
+      "gap_s": 0,
+      "link": "uniswap.org",
+      "status": "ALLOWED",
+      "time": 1797605207,
+      "verdict": "NOT_LISTED",
+      "why": "ChainPatrol does not block uniswap.org (ALLOWED) at the time of this ruling.",
+      "tx": "0xee190aeb2debcf6e04f5feb003d0fb02a8ce61524ca8ca635f16abcb8f48b819",
+      "chain_name": "ethereum",
+      "ruled_at": 1797606566,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "UNKNOWN_TX": {
+    "hash": "0x4b1b82991c0f69d8ff01fecd39a9def86a2336969f613237161e240b99731c7d",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "exists": false
+    },
+    "final": true
+  },
+  "OTHER_CHAIN": {
+    "hash": "0x8ccf9c3b2d7c9fee094fd1e8b7b98523e079ee80d0feec27c699a4d455c0e32b",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "exists": false
+    },
+    "final": true
+  },
+  "NOT_A_LINK": {
+    "hash": "0xcaf47db9c1a5f22ebe5a26a961fd7f0dcbe0236668a4af61dda6ad8b8bfffc89",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "exists": false
+    },
+    "final": true
+  },
+  "JUMPER_EDGE": {
+    "hash": "0xda4d003d62d62a5985e5a73b69434d0a5237845d3451bef1ce2500c519e51464",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657922,
+      "chain": 1,
+      "classified_at": "2026-12-18T14:47:03.951Z",
+      "evidence": "e8ed2763faa37c2f3f7009423a41472ad4271a1714161467e5c4058ee0ec62e4",
+      "from": "0x05cd9660d3ff4d4de8ddfb139819595795a5e01f",
+      "gap_s": 16,
+      "link": "jumper.markets",
+      "status": "BLOCKED",
+      "time": 1797605207,
+      "verdict": "UNWARNED",
+      "why": "ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 16 s after block 26657922.",
+      "tx": "0xee190aeb2debcf6e04f5feb003d0fb02a8ce61524ca8ca635f16abcb8f48b819",
+      "chain_name": "ethereum",
+      "ruled_at": 1797606249,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "KRAKEN_EDGE": {
+    "hash": "0xc7ab8918b43dc7b6c4ea24a4d966ea3756f8a21abdf9c1fdd42c88523a6da287",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657922,
+      "chain": 1,
+      "classified_at": "2026-12-18T14:50:35.291Z",
+      "evidence": "e646107e4507c77f7ee62b26308e1a4e4c438a23555b5f034e8571a81ae1b835",
+      "from": "0x05cd9660d3ff4d4de8ddfb139819595795a5e01f",
+      "gap_s": 228,
+      "link": "sites.google.com/view/kraken-live-chat-us/home",
+      "status": "BLOCKED",
+      "time": 1797605207,
+      "verdict": "UNWARNED",
+      "why": "ChainPatrol first blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 228 s after block 26657922.",
+      "tx": "0xee190aeb2debcf6e04f5feb003d0fb02a8ce61524ca8ca635f16abcb8f48b819",
+      "chain_name": "ethereum",
+      "ruled_at": 1797606479,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "transcript": [
+    "Forewarned, proven on GenLayer Bradbury with real transactions and real ChainPatrol listings",
+    "  court 0xe129057EB04d2Bbeb3A6E725dDdD4Ed6f432fcaB | asked by pchg 0xbdb591cddd787956a4fb17a8f4c325366525efd2 | listing: ChainPatrol | each transaction: two RPCs of its chain",
+    "\nrulings",
+    "  PASS  jumper.markets, an Ethereum transaction sent after ChainPatrol blocked it: FOREWARNED, wanted FOREWARNED | ChainPatrol blocked jumper.markets at 2026-12-18T14:47:03.951Z, 751 s before block 26657985.",
+    "  PASS  jumper.markets, an Ethereum transaction sent minutes before it was blocked: UNWARNED, wanted UNWARNED | ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 400 s after block 26657890.",
+    "  PASS  base-careers.online, a Base transaction after it was blocked: FOREWARNED, wanted FOREWARNED | ChainPatrol blocked base-careers.online at 2026-12-18T14:16:57.836Z, 1743 s before block 72073930.",
+    "  PASS  a fake Kraken support page on sites.google.com (a path, not a whole host): FOREWARNED, wanted FOREWARNED | ChainPatrol blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 539 s before block 26657985.",
+    "  PASS  jumper.markets, an Ethereum transaction 16 s before ChainPatrol blocked it: UNWARNED, wanted UNWARNED | ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 16 s after block 26657922.",
+    "  PASS  the fake Kraken page, the same transaction, minutes before it was blocked: UNWARNED, wanted UNWARNED | ChainPatrol first blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 228 s after block 26657922.",
+    "  PASS  uniswap.org, which ChainPatrol allows: NOT_LISTED, wanted NOT_LISTED | ChainPatrol does not block uniswap.org (ALLOWED) at the time of this ruling.",
+    "\nno ruling where there is nothing to rule on",
+    "  PASS  a hash Ethereum never saw: nothing stored | round ACCEPTED FINISHED_WITH_RETURN",
+    "  PASS  a chain the court does not read: nothing stored | round ACCEPTED FINISHED_WITH_RETURN",
+    "  PASS  something that is not a link: nothing stored | round ACCEPTED FINISHED_WITH_RETURN",
+    "\nreads other contracts gate on",
+    "  PASS  forewarned() is true for the FOREWARNED ruling",
+    "  PASS  forewarned() is false for UNWARNED and NOT_LISTED",
+    "  PASS  every ruling names the sender, block time, classification time and an evidence digest",
+    "\na final ruling is never changed",
+    "  PASS  asking again leaves the ruling as it was",
+    "  PASS  the court lists exactly its seven rulings | FOREWARNED, FOREWARNED, NOT_LISTED, UNWARNED, FOREWARNED, UNWARNED, UNWARNED",
+    "\n15/15 checks passed"
+  ],
+  "checks": [
+    {
+      "label": "jumper.markets, an Ethereum transaction sent after ChainPatrol blocked it: FOREWARNED, wanted FOREWARNED",
+      "ok": true,
+      "detail": "ChainPatrol blocked jumper.markets at 2026-12-18T14:47:03.951Z, 751 s before block 26657985."
+    },
+    {
+      "label": "jumper.markets, an Ethereum transaction sent minutes before it was blocked: UNWARNED, wanted UNWARNED",
+      "ok": true,
+      "detail": "ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 400 s after block 26657890."
+    },
+    {
+      "label": "base-careers.online, a Base transaction after it was blocked: FOREWARNED, wanted FOREWARNED",
+      "ok": true,
+      "detail": "ChainPatrol blocked base-careers.online at 2026-12-18T14:16:57.836Z, 1743 s before block 72073930."
+    },
+    {
+      "label": "a fake Kraken support page on sites.google.com (a path, not a whole host): FOREWARNED, wanted FOREWARNED",
+      "ok": true,
+      "detail": "ChainPatrol blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 539 s before block 26657985."
+    },
+    {
+      "label": "jumper.markets, an Ethereum transaction 16 s before ChainPatrol blocked it: UNWARNED, wanted UNWARNED",
+      "ok": true,
+      "detail": "ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 16 s after block 26657922."
+    },
+    {
+      "label": "the fake Kraken page, the same transaction, minutes before it was blocked: UNWARNED, wanted UNWARNED",
+      "ok": true,
+      "detail": "ChainPatrol first blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 228 s after block 26657922."
+    },
+    {
+      "label": "uniswap.org, which ChainPatrol allows: NOT_LISTED, wanted NOT_LISTED",
+      "ok": true,
+      "detail": "ChainPatrol does not block uniswap.org (ALLOWED) at the time of this ruling."
+    },
+    {
+      "label": "a hash Ethereum never saw: nothing stored",
+      "ok": true,
+      "detail": "round ACCEPTED FINISHED_WITH_RETURN"
+    },
+    {
+      "label": "a chain the court does not read: nothing stored",
+      "ok": true,
+      "detail": "round ACCEPTED FINISHED_WITH_RETURN"
+    },
+    {
+      "label": "something that is not a link: nothing stored",
+      "ok": true,
+      "detail": "round ACCEPTED FINISHED_WITH_RETURN"
+    },
+    {
+      "label": "forewarned() is true for the FOREWARNED ruling",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "forewarned() is false for UNWARNED and NOT_LISTED",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "every ruling names the sender, block time, classification time and an evidence digest",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "asking again leaves the ruling as it was",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "label": "the court lists exactly its seven rulings",
+      "ok": true,
+      "detail": "FOREWARNED, FOREWARNED, NOT_LISTED, UNWARNED, FOREWARNED, UNWARNED, UNWARNED"
+    }
+  ],
+  "JUMPER_AFTER": {
+    "hash": "0x03338949acc07e1922f26ca8308b8719674b65a3e16601c5e6eaf546dd63ea63",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657985,
+      "chain": 1,
+      "classified_at": "2026-12-18T14:47:03.951Z",
+      "evidence": "2cd5f40f2801a12e064c371fab51c9eba1494685ba820b2744f26e8da84754dd",
+      "from": "0xbeef90825a27029c1de86ddf42dc3dcd16338003",
+      "gap_s": 751,
+      "link": "jumper.markets",
+      "status": "BLOCKED",
+      "time": 1797605975,
+      "verdict": "FOREWARNED",
+      "why": "ChainPatrol blocked jumper.markets at 2026-12-18T14:47:03.951Z, 751 s before block 26657985.",
+      "tx": "0xa57cfabbf57ce208f52a084494827d635c56fbcbd2c11d54f8ee147817ce5293",
+      "chain_name": "ethereum",
+      "ruled_at": 1797606944,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "timed_out": [
+    {
+      "case": "KRAKEN_PAGE",
+      "hash": "0xa431a76e1acea4b52f39eee39ed168ee8500e2b00fd331327018c455de442fd2",
+      "status": "LEADER_TIMEOUT"
+    }
+  ],
+  "KRAKEN_PAGE": {
+    "hash": "0x5f0079bd0c85b167a045b418b8a5e6d285c0607d46b6c17eee0f1ec0183aead6",
+    "status": "ACCEPTED",
+    "result": "FINISHED_WITH_RETURN",
+    "ruling": {
+      "block": 26657985,
+      "chain": 1,
+      "classified_at": "2026-12-18T14:50:35.291Z",
+      "evidence": "e48432bc631334daf30394ba91d0256cf44fcdceca15c44649adb2b763ec72f5",
+      "from": "0xbeef90825a27029c1de86ddf42dc3dcd16338003",
+      "gap_s": 539,
+      "link": "sites.google.com/view/kraken-live-chat-us/home",
+      "status": "BLOCKED",
+      "time": 1797605975,
+      "verdict": "FOREWARNED",
+      "why": "ChainPatrol blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 539 s before block 26657985.",
+      "tx": "0xa57cfabbf57ce208f52a084494827d635c56fbcbd2c11d54f8ee147817ce5293",
+      "chain_name": "ethereum",
+      "ruled_at": 1797608426,
+      "by": "0xbdb591cddd787956a4fb17a8f4c325366525efd2",
+      "sources": {
+        "listing": "https://app.chainpatrol.io/api/v2/asset/check",
+        "chain": [
+          "https://rpc.mevblocker.io",
+          "https://gateway.tenderly.co/public/mainnet"
+        ]
+      }
+    },
+    "final": true
+  },
+  "again": "0xd21e91486ba22d00c10c077bf172ac6cee41ec5918ab67bdb84e40907e00afd2"
+}

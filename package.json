@@ -1,0 +1,17 @@
+{
+  "name": "forewarned",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Forewarned: Internet Court rulings on whether a scam link was already on the ChainPatrol blocklist before the transaction that lost the money. FOREWARNED, UNWARNED or NOT_LISTED, no model",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "https://github.com/JspIIV/forewarned.git" },
+  "scripts": {
+    "test": "python tests/forewarned_rules.py",
+    "test:live": "python tests/forewarned_rules.py --live"
+  },
+  "dependencies": {
+    "ethers": "^6.17.0",
+    "genlayer-js": "^2.1.0"
+  }
+}

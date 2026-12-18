@@ -1,0 +1,27 @@
+Forewarned, proven on GenLayer Bradbury with real transactions and real ChainPatrol listings
+  court 0xe129057EB04d2Bbeb3A6E725dDdD4Ed6f432fcaB | asked by pchg 0xbdb591cddd787956a4fb17a8f4c325366525efd2 | listing: ChainPatrol | each transaction: two RPCs of its chain
+
+rulings
+  PASS  jumper.markets, an Ethereum transaction sent after ChainPatrol blocked it: FOREWARNED, wanted FOREWARNED | ChainPatrol blocked jumper.markets at 2026-12-18T14:47:03.951Z, 751 s before block 26657985.
+  PASS  jumper.markets, an Ethereum transaction sent minutes before it was blocked: UNWARNED, wanted UNWARNED | ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 400 s after block 26657890.
+  PASS  base-careers.online, a Base transaction after it was blocked: FOREWARNED, wanted FOREWARNED | ChainPatrol blocked base-careers.online at 2026-12-18T14:16:57.836Z, 1743 s before block 72073930.
+  PASS  a fake Kraken support page on sites.google.com (a path, not a whole host): FOREWARNED, wanted FOREWARNED | ChainPatrol blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 539 s before block 26657985.
+  PASS  jumper.markets, an Ethereum transaction 16 s before ChainPatrol blocked it: UNWARNED, wanted UNWARNED | ChainPatrol first blocked jumper.markets at 2026-12-18T14:47:03.951Z, 16 s after block 26657922.
+  PASS  the fake Kraken page, the same transaction, minutes before it was blocked: UNWARNED, wanted UNWARNED | ChainPatrol first blocked sites.google.com/view/kraken-live-chat-us/home at 2026-12-18T14:50:35.291Z, 228 s after block 26657922.
+  PASS  uniswap.org, which ChainPatrol allows: NOT_LISTED, wanted NOT_LISTED | ChainPatrol does not block uniswap.org (ALLOWED) at the time of this ruling.
+
+no ruling where there is nothing to rule on
+  PASS  a hash Ethereum never saw: nothing stored | round ACCEPTED FINISHED_WITH_RETURN
+  PASS  a chain the court does not read: nothing stored | round ACCEPTED FINISHED_WITH_RETURN
+  PASS  something that is not a link: nothing stored | round ACCEPTED FINISHED_WITH_RETURN
+
+reads other contracts gate on
+  PASS  forewarned() is true for the FOREWARNED ruling
+  PASS  forewarned() is false for UNWARNED and NOT_LISTED
+  PASS  every ruling names the sender, block time, classification time and an evidence digest
+
+a final ruling is never changed
+  PASS  asking again leaves the ruling as it was
+  PASS  the court lists exactly its seven rulings | FOREWARNED, FOREWARNED, NOT_LISTED, UNWARNED, FOREWARNED, UNWARNED, UNWARNED
+
+15/15 checks passed
